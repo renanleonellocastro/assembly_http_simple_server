@@ -16,11 +16,7 @@ It accepts TCPs connections and responds with a minimal `HTTP/1.1` message. The 
 $ ./assembly-http-server
 # (server running)
 
-$ curl -Li http://0.0.0.1:8080/
-HTTP/1.1 200 OK
-Content-Type: text/plain; charset=utf-8
-Content-Length: 29
-
+$ curl http://0.0.0.0:8080
 Hello from asm HTTP server!
 
 ```
