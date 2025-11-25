@@ -1,4 +1,4 @@
-# 🚀 Assembly x86_64 HTTP Simple Server
+# 🚀 Assembly x86 HTTP Simple Server
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Architecture](https://img.shields.io/badge/Architecture-x86__64-blue)]()
